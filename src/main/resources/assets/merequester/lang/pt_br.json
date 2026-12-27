@@ -2,7 +2,10 @@
   "itemGroup.merequester.tab": "ME Requester",
 
   "item.merequester.requester_terminal": "Terminal Requisitor ME",
+  "item.merequester.wireless_requester_terminal": "Terminal Requisitor Sem Fio",
   "block.merequester.requester": "Requisitor ME",
+
+  "key.ae2.wireless_requester_terminal": "Abrir Terminal Requisitor Sem Fio",
 
   "gui.merequester.requester_terminal": "Term. Requisitor ME",
   "gui.merequester.no_requesters": "Sem Requisitores ME na rede!",
@@ -17,14 +20,16 @@
 
   "tooltip.merequester.toggle": "Alternar requisição",
   "tooltip.merequester.amount": "Quantidade para estocar",
-  "tooltip.merequester.batch": "Tamanho da fila",
+  "tooltip.merequester.batch": "Tamanho do lote",
   "tooltip.merequester.submit": "Enviar mudanças",
   "tooltip.merequester.status": "Estado da Requisição",
 
   "tooltip.merequester.idle": "Inativo",
-  "tooltip.merequester.idle_desc": "O Requisitor ME está inativo quando a quantidade solicitada já foi atingida, não há padrão de fabricação para este item ou fluido ou se não houver ingredientes suficientes para mais fabricações.",
+  "tooltip.merequester.idle_desc": "O Requisitor ME fica inativo quando a quantidade solicitada já foi atingida ou não há padrão de fabricação para este item ou fluido.",
   "tooltip.merequester.missing": "Ingredientes Ausentes",
   "tooltip.merequester.missing_desc": "O sistema está sem ingredientes para fabricar o item ou fluido solicitado. O processo será retomado quando os ingredientes estiverem disponíveis.",
+  "tooltip.merequester.cpu": "Sem CPU",
+  "tooltip.merequester.cpu_desc": "O sistema não encontrou uma CPU adequada para a fabricação. O processo será retomado quando uma CPU for encontrada.",
   "tooltip.merequester.link": "Fabricando",
   "tooltip.merequester.link_desc": "O sistema atualmente está fabricando o item ou fluido requisitado.",
   "tooltip.merequester.export": "Exportando",
